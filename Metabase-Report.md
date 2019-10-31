@@ -14,12 +14,56 @@ List of Metabase Reports -
 
 ## Age-wise Registration
 
+#### Logic:
+
+#### X-Axis:
+
+#### Y-Axis:
+
 ## Category wise Registration
+
+#### Logic:
+
+#### X-Axis:
+
+#### Y-Axis:
 
 ## Class wise Registration
 
+#### Logic:
+
+#### X-Axis:
+
+#### Y-Axis:
+
 ## Gender wise Registration
+
+#### Logic:
+
+#### X-Axis:
+
+#### Y-Axis:
 
 ## Streamwise Registration
 
+#### Logic:
+
+#### X-Axis:
+
+#### Y-Axis:
+
 ## Line List of Children registered
+
+**Purpose of the report:** 
+
+**Logic for data:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+
+**Filters:** 

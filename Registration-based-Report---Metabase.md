@@ -1,4 +1,3 @@
-## Registration based Reports 
 List of Metabase Reports - 
 
 1. Age-wise Registration

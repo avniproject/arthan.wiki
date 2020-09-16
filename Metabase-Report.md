@@ -1,3 +1,4 @@
+## Registration based Reports 
 List of Metabase Reports - 
 
 1. Age-wise Registration
@@ -12,7 +13,7 @@ List of Metabase Reports -
 
 6. Line List of Children registered
 
-## Age-wise Registration
+### Age-wise Registration
 
 #### Logic:
 
@@ -20,7 +21,7 @@ List of Metabase Reports -
 
 #### Y-Axis:
 
-## Category wise Registration
+### Category wise Registration
 
 #### Logic:
 
@@ -28,7 +29,7 @@ List of Metabase Reports -
 
 #### Y-Axis:
 
-## Class wise Registration
+### Class wise Registration
 
 #### Logic:
 
@@ -36,7 +37,7 @@ List of Metabase Reports -
 
 #### Y-Axis:
 
-## Gender wise Registration
+### Gender wise Registration
 
 #### Logic:
 
@@ -44,7 +45,7 @@ List of Metabase Reports -
 
 #### Y-Axis:
 
-## Streamwise Registration
+### Streamwise Registration
 
 #### Logic:
 
@@ -52,7 +53,7 @@ List of Metabase Reports -
 
 #### Y-Axis:
 
-## Line List of Children registered
+### Line List of Children registered
 
 **Purpose of the report:** 
 

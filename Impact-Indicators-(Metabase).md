@@ -1,40 +1,40 @@
 ## List of Reports
 
-1. Report of Interest, Strengths and weakness
+[1. Report of Interest, Strengths and weakness](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#1-report-of-interest-strengths-and-weakness)
 
-2. Report of More Collaborative
+[2. Report of More Collaborative](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#2-report-of-more-collaborative)
 
-3. Report on More Creative
+[3. Report on More Creative](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#3-report-on-more-creative)
 
-4. Report of Better Communicators
+[4. Report of Better Communicators](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#4-report-of-better-communicators)
 
-5. Report of Better Critical thinking skills
+[5. Report of Better Critical thinking skills](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#5-report-of-better-critical-thinking-skills)
 
-6. Report of Increase in self rating of skills
+[6. Report of Increase in self rating of skills](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#6-report-of-increase-in-self-rating-of-skills)
 
-7. Report of Increase in awareness of their skills
+[7. Report of Increase in awareness of their skills](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#7-report-of-increase-in-awareness-of-their-skills)
 
-8. Report of Increase in Understanding the importance of these skills
+[8. Report of Increase in Understanding the importance of these skills](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#8-report-of-increase-in-understanding-the-importance-of-these-skills)
 
-9. Report of understanding of planning and its importance
+[9. Report of understanding of planning and its importance](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#9-report-of-understanding-of-planning-and-its-importance)
 
-10. Report of Increase in Planning as a habit
+[10. Report of Increase in Planning as a habit](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#10-report-of-increase-in-planning-as-a-habit)
 
-11. Report of Increase in number of kids who have plan for the future
+[11. Report of Increase in number of kids who have plan for the future](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#11-report-of-increase-in-number-of-kids-who-have-plan-for-the-future)
 
-12. Report of Decrease in number of kids who are stuck
+[12. Report of Decrease in number of kids who are stuck](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#12-report-of-decrease-in-number-of-kids-who-are-stuck)
 
-13. Report of Understanding of challenges one will face
+[13. Report of Understanding of challenges one will face](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#13-report-of-understanding-of-challenges-one-will-face)
 
-14. Report of final plan
+[14. Report of final plan](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#14-report-of-final-plan)
 
 ## SOME EXTRA REPORTS
 
-1. Both Baseline and Endline Done
+[1. Both Baseline and Endline Done](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#1-both-baseline-and-endline-done)
 
-2. Only Baseline done Endline not done
+[2. Only Baseline done Endline not done](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#2-only-baseline-done-endline-not-done)
 
-3. Only Endline done Baseline not done
+[3. Only Endline done Baseline not done](https://github.com/avniproject/arthan/wiki/Impact-Indicators-(Metabase)#3-only-endline-done-baseline-not-done)
 
 #### Common Filters - 
 

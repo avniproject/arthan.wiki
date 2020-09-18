@@ -52,6 +52,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[1_Report of Interest, Strengths and weakness](https://reporting.avniproject.org/question/722)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -63,6 +65,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[2_Report of More Collaborative](https://reporting.avniproject.org/question/723)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -76,6 +80,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[3_Report on More Creative](https://reporting.avniproject.org/question/751)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -87,6 +93,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[4_Report of Better Communicators](https://reporting.avniproject.org/question/752)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -100,6 +108,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[5_Report of Better Critical thinking skills](https://reporting.avniproject.org/question/724)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -111,6 +121,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[6_Report of Increase in self rating of skills](https://reporting.avniproject.org/question/753)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -124,6 +136,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[7_Report of Increase in awareness of their skills](https://reporting.avniproject.org/question/725)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -135,6 +149,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[8_Report of Increase in Understanding the importance of these skills](https://reporting.avniproject.org/question/754)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -148,6 +164,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[9_Report of understanding of planning and its importance](https://reporting.avniproject.org/question/726)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -159,6 +177,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[10_Report of Increase in Planning as a habit](https://reporting.avniproject.org/question/755)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -172,6 +192,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[11_Report of Increase in number of kids who have plan for the future](https://reporting.avniproject.org/question/727)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -183,6 +205,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[12_Report of Decrease in number of kids who are stuck](https://reporting.avniproject.org/question/756)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -196,6 +220,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[13_Report of Understanding of challenges one will face](https://reporting.avniproject.org/question/757)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -207,6 +233,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[14_Report of final plan](https://reporting.avniproject.org/question/728)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -222,6 +250,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[Both baseline and endline done](https://reporting.avniproject.org/question/985)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -234,6 +264,8 @@ School:
 
 **Title of Report in Metabase:** 
 
+[Only Baseline done Endline not done](https://reporting.avniproject.org/question/986)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -245,6 +277,8 @@ School:
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
+
+[Only Endline done Baseline not done](https://reporting.avniproject.org/question/987)
 
 **Columns (along with logic for columns except the basic ones):**
 

@@ -14,43 +14,59 @@ List of Metabase Reports -
 
 ### Age-wise Registration
 
-#### Logic: This is a bar graph. This shows the number of kids registered in the system by age. (<12,12,13,14,15,16,17,18,>18)
+#### Logic: 
+This is a bar graph. This shows the number of kids registered in the system by age. (<12,12,13,14,15,16,17,18,>18)
 
-#### Metabse: [Bar Graph - Age wise Registration](https://reporting.avniproject.org/question/575)
+#### Metabse: 
+[Bar Graph - Age wise Registration](https://reporting.avniproject.org/question/575)
 
-#### X-Axis: On X-Axis, age is shown (<12,12,13,14,15,16,17,18,>18).
+#### X-Axis: 
+On X-Axis, age is shown (<12,12,13,14,15,16,17,18,>18).
 
-#### Y-Axis: On Y-Axis, it shows the count of kids registered in the system in that age group.
+#### Y-Axis: 
+On Y-Axis, it shows the count of kids registered in the system in that age group.
 
 ### Category wise Registration
 
-#### Logic: This is a bar graph. This shows the number of kids registered in the system by caste category. (ST, SC, OBC, General)
+#### Logic: 
+This is a bar graph. This shows the number of kids registered in the system by caste category. (ST, SC, OBC, General)
 
-#### Metabse: [Bar Graph - Category wise Registration](https://reporting.avniproject.org/question/577)
+#### Metabse: 
+[Bar Graph - Category wise Registration](https://reporting.avniproject.org/question/577)
 
-#### X-Axis: On X-Axis, caste category is shown (ST, SC, OBC, General)
+#### X-Axis: 
+On X-Axis, caste category is shown (ST, SC, OBC, General)
 
-#### Y-Axis: On Y-Axis, it shows the count of kids registered in the system in caste category.
+#### Y-Axis: 
+On Y-Axis, it shows the count of kids registered in the system in caste category.
 
 ### Class wise Registration
 
 #### Logic: 
+This is a bar graph. This shows the number of kids registered in the system by the class/std they are studying in. (6A, 7B etc)
 
-#### Metabse: [Bar Graph - Class wise Registration](https://reporting.avniproject.org/question/580)
+#### Metabse: 
+[Bar Graph - Class wise Registration](https://reporting.avniproject.org/question/580)
 
 #### X-Axis:
+On X-Axis, class/std are shown (6A, 7B, 10C etc)
 
-#### Y-Axis:
+#### Y-Axis: 
+On Y-Axis, it shows the count of kids registered in the system in this class/std.
 
 ### Gender wise Registration
 
 #### Logic:
+This is a bar graph. This shows the number of kids registered in the system by gender. (Male, Female, Other)
 
-#### Metabse: [Bar Graph - Gender wise Registration](https://reporting.avniproject.org/question/579)
+#### Metabse: 
+[Bar Graph - Gender wise Registration](https://reporting.avniproject.org/question/579)
 
 #### X-Axis:
+On X-Axis, Gender is shown (Male, Female, Other)
 
-#### Y-Axis:
+#### Y-Axis: 
+On Y-Axis, it shows the count of kids registered in the system with the particular Gender.
 
 ### Streamwise Registration
 
@@ -77,3 +93,9 @@ List of Metabase Reports -
 |||
 
 **Filters:** 
+Gender:
+Category:
+Class:
+Stream: 
+StudentID:
+Registration Date:

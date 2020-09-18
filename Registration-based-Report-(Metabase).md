@@ -14,27 +14,27 @@ List of Metabase Reports -
 
 ### Age-wise Registration
 
-#### Logic:
+#### Logic: This is a bar graph. This shows the number of kids registered in the system by age. (<12,12,13,14,15,16,17,18,>18)
 
 #### Metabse: [Bar Graph - Age wise Registration](https://reporting.avniproject.org/question/575)
 
-#### X-Axis:
+#### X-Axis: On X-Axis, age is shown (<12,12,13,14,15,16,17,18,>18).
 
-#### Y-Axis:
+#### Y-Axis: On Y-Axis, it shows the count of kids registered in the system in that age group.
 
 ### Category wise Registration
 
-#### Logic:
+#### Logic: This is a bar graph. This shows the number of kids registered in the system by caste category. (ST, SC, OBC, General)
 
 #### Metabse: [Bar Graph - Category wise Registration](https://reporting.avniproject.org/question/577)
 
-#### X-Axis:
+#### X-Axis: On X-Axis, caste category is shown (ST, SC, OBC, General)
 
-#### Y-Axis:
+#### Y-Axis: On Y-Axis, it shows the count of kids registered in the system in caste category.
 
 ### Class wise Registration
 
-#### Logic:
+#### Logic: 
 
 #### Metabse: [Bar Graph - Class wise Registration](https://reporting.avniproject.org/question/580)
 

@@ -107,9 +107,15 @@ This is the list of all the students/kids registered in the system.
 |Stream|Study stream of the student (medical, science, art, commerce)|
 
 **Filters:** 
+
 Gender: dropdown filter with gender options
+
 Category: dropdown filter with caste category options
+
 Class: dropdown filter with class options
+
 Stream: dropdown filter with the stream option
+
 StudentID: This is a text filter, put the student and run the report.
+
 Registration Date: User can select the date of registration and it ill show all the students got registered on that date.

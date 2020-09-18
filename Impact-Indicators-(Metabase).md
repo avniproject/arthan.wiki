@@ -38,13 +38,13 @@
 
 #### Common Filters - 
 
-Gender:
+Gender: Dropdown filter for gender (Male, Female, Other)
 
-Class:
+Class: Class/Std. of student
 
-Partner: 
+Partner: Partner organisation list
 
-School:
+School: Name of school in the filter
 
 ## 1. Report of Interest, Strengths and weakness
 

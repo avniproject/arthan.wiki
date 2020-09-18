@@ -58,7 +58,17 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Interest baseline||
+|Interest endline||
+|Strenghts baseline||
+|Strenghts endline||
+|Weakness baseline||
+|Weakness endline||
 
 ## 2. Report of More Collaborative
 
@@ -72,7 +82,17 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Like working with others||
+|Endline: Like working with others||
+|Baseline: Group Activity||
+|Endline: Group Activity||
+|Baseline: People like working with me||
+|Baseline: People like working with me||
 
 ## 3. Report on More Creative
 
@@ -86,6 +106,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
 |||
 
 ## 4. Report of Better Communicators

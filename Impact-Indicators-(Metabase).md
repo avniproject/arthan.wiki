@@ -111,7 +111,12 @@ School: Name of school in the filter
 |School Name||
 |Gender||
 |Partner||
-|||
+|Baseline: I like thinking differently from others||
+|Endline: I like thinking differently from others||
+|Baseline: I like thinking of new ideas||
+|Endline: I like thinking of new ideas||
+|Baseline: I am a very curious person||
+|Endline: I am a very curious person||
 
 ## 4. Report of Better Communicators
 
@@ -125,7 +130,13 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: People think I am a good listener||
+|Endline: People think I am a good listener||
 
 ## 5. Report of Better Critical thinking skills
 
@@ -139,7 +150,17 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: I like to think logically and rationally||
+|Endline:I like to think logically and rationally||
+|Baseline: I like to debate and discuss using structured arguments and thought processes||
+|Endline: I like to debate and discuss using structured arguments and thought processes||
+|Baseline: I ask a lot of questions||
+|Endline: I ask a lot of questions||
 
 ## 6. Report of Increase in self rating of skills
 

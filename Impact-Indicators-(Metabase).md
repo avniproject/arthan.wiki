@@ -174,7 +174,19 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: On a scale of 1-5, rate yourself on your Communication Skills||
+|Endline: On a scale of 1-5, rate yourself on your Communication Skills||
+|Baseline: On a scale of 1-5, rate yourself on collaboration||
+|Endline: On a scale of 1-5, rate yourself on collaboration||
+|Baseline: On a scale of 1-5, rate yourself on creativity||
+|Endline: On a scale of 1-5, rate yourself on creativity||
+|Baseline: On a scale of 1-5, rate yourself on critical thinking||
+|Endline: On a scale of 1-5, rate yourself on critical thinking||
 
 ## 7. Report of Increase in awareness of their skills
 
@@ -188,7 +200,15 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
+|Endline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
+|Baseline: How many soft skills do you think you have?||
+|Endline: How many soft skills do you think you have?||
 
 ## 8. Report of Increase in Understanding the importance of these skills
 
@@ -202,7 +222,13 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Do you think these skills will help you in your work place?||
+|Endline: Do you think these skills will help you in your work place?||
 
 ## 9. Report of understanding of planning and its importance
 
@@ -216,7 +242,15 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Do you understand what planning is?||
+|Endline: Do you understand what planning is?||
+|Baseline: On a scale of 1- 3, how important do you think planning is?||
+|Endline: On a scale of 1- 3, how important do you think planning is?||
 
 ## 10. Report of Increase in Planning as a habit
 
@@ -230,7 +264,15 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: You have an event in 3 months. What do you do?||
+|Endline: You have an event in 3 months. What do you do?||
+|Baseline: How much have you thought about planning your career?||
+|Endline: How much have you thought about planning your career?||
 
 ## 11. Report of Increase in number of kids who have plan for the future
 
@@ -244,7 +286,15 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: What do you plan to do after high school?||
+|Endline: What do you plan to do after high school?||
+|Baseline: Do you know what you want to study after you finish school?||
+|Endline: Do you know what you want to study after you finish school?||
 
 ## 12. Report of Decrease in number of kids who are stuck
 
@@ -258,7 +308,13 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Are you stuck anywhere in the process? If yes, where?||
+|Endline: Are you stuck anywhere in the process? If yes, where?||
 
 ## 13. Report of Understanding of challenges one will face
 
@@ -272,7 +328,13 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Do you think you will face challenges in reaching your dream career?||
+|Endline: Do you think you will face challenges in reaching your dream career?||
 
 ## 14. Report of final plan
 
@@ -286,7 +348,17 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|||
+|Full Name||
+|Class Name||
+|School Name||
+|Gender||
+|Partner||
+|Baseline: Have you worked on your Individual Development Plan||
+|Endline: Have you worked on your Individual Development Plan||
+|Baseline: Do you have your top 2 career options in mind?||
+|Endline: Do you have your top 2 career options in mind?||
+|Baseline: Do you have a plan for the next 2 years?||
+|Endline: Do you have a plan for the next 2 years?||
 
 ## SOME EXTRA REPORTS
 
@@ -298,12 +370,6 @@ School: Name of school in the filter
 
 [Both baseline and endline done](https://reporting.avniproject.org/question/985)
 
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|||
-
 ## 2. Only Baseline done Endline not done
 
 **Criteria / Logic for data:**
@@ -312,11 +378,6 @@ School: Name of school in the filter
 
 [Only Baseline done Endline not done](https://reporting.avniproject.org/question/986)
 
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|||
 
 ## 3. Only Endline done Baseline not done
 
@@ -325,9 +386,3 @@ School: Name of school in the filter
 **Title of Report in Metabase:** 
 
 [Only Endline done Baseline not done](https://reporting.avniproject.org/question/987)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|||

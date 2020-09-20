@@ -118,7 +118,7 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
 |Baseline: I like thinking differently from others|Answer given by the student for the given question during baseline encounter|
-|Endline: I like thinking differently from others||
+|Endline: I like thinking differently from others|Answer given by the student for the given question during endline encounter|
 |Baseline: I like thinking of new ideas|Answer given by the student for the given question during baseline encounter|
 |Endline: I like thinking of new ideas|Answer given by the student for the given question during endline encounter|
 |Baseline: I am a very curious person|Answer given by the student for the given question during baseline encounter|

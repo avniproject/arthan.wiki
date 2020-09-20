@@ -50,6 +50,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [1_Report of Interest, Strengths and weakness](https://reporting.avniproject.org/question/722)
@@ -58,21 +60,23 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
-|Interest baseline||
-|Interest endline||
-|Strenghts baseline||
-|Strenghts endline||
-|Weakness baseline||
-|Weakness endline||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
+|Interest baseline|Answer given by the student for their interest during baseline encounter|
+|Interest endline|Answer given by the student for their interest during endline encounter|
+|Strenghts baseline|Answer given by the student for their strengths during baseline encounter|
+|Strenghts endline|Answer given by the student for their strengths during endline encounter|
+|Weakness baseline|Answer given by the student for their weakness during baseline encounter|
+|Weakness endline|Answer given by the student for their weakness during endline encounter|
 
 ## 2. Report of More Collaborative
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
 
 **Title of Report in Metabase:** 
 
@@ -82,11 +86,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Like working with others||
 |Endline: Like working with others||
 |Baseline: Group Activity||
@@ -98,6 +102,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [3_Report on More Creative](https://reporting.avniproject.org/question/751)
@@ -106,11 +112,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: I like thinking differently from others||
 |Endline: I like thinking differently from others||
 |Baseline: I like thinking of new ideas||
@@ -122,6 +128,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [4_Report of Better Communicators](https://reporting.avniproject.org/question/752)
@@ -130,17 +138,19 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: People think I am a good listener||
 |Endline: People think I am a good listener||
 
 ## 5. Report of Better Critical thinking skills
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
 
 **Title of Report in Metabase:** 
 
@@ -150,11 +160,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: I like to think logically and rationally||
 |Endline:I like to think logically and rationally||
 |Baseline: I like to debate and discuss using structured arguments and thought processes||
@@ -166,6 +176,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [6_Report of Increase in self rating of skills](https://reporting.avniproject.org/question/753)
@@ -174,11 +186,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: On a scale of 1-5, rate yourself on your Communication Skills||
 |Endline: On a scale of 1-5, rate yourself on your Communication Skills||
 |Baseline: On a scale of 1-5, rate yourself on collaboration||
@@ -192,6 +204,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [7_Report of Increase in awareness of their skills](https://reporting.avniproject.org/question/725)
@@ -200,11 +214,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
 |Endline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
 |Baseline: How many soft skills do you think you have?||
@@ -214,6 +228,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [8_Report of Increase in Understanding the importance of these skills](https://reporting.avniproject.org/question/754)
@@ -221,18 +237,19 @@ School: Name of school in the filter
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
-|:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Do you think these skills will help you in your work place?||
 |Endline: Do you think these skills will help you in your work place?||
 
 ## 9. Report of understanding of planning and its importance
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
 
 **Title of Report in Metabase:** 
 
@@ -242,11 +259,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Do you understand what planning is?||
 |Endline: Do you understand what planning is?||
 |Baseline: On a scale of 1- 3, how important do you think planning is?||
@@ -256,6 +273,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [10_Report of Increase in Planning as a habit](https://reporting.avniproject.org/question/755)
@@ -264,11 +283,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: You have an event in 3 months. What do you do?||
 |Endline: You have an event in 3 months. What do you do?||
 |Baseline: How much have you thought about planning your career?||
@@ -278,6 +297,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [11_Report of Increase in number of kids who have plan for the future](https://reporting.avniproject.org/question/727)
@@ -286,11 +307,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: What do you plan to do after high school?||
 |Endline: What do you plan to do after high school?||
 |Baseline: Do you know what you want to study after you finish school?||
@@ -300,6 +321,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
+
 **Title of Report in Metabase:** 
 
 [12_Report of Decrease in number of kids who are stuck](https://reporting.avniproject.org/question/756)
@@ -308,17 +331,19 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Are you stuck anywhere in the process? If yes, where?||
 |Endline: Are you stuck anywhere in the process? If yes, where?||
 
 ## 13. Report of Understanding of challenges one will face
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
 
 **Title of Report in Metabase:** 
 
@@ -328,17 +353,19 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Do you think you will face challenges in reaching your dream career?||
 |Endline: Do you think you will face challenges in reaching your dream career?||
 
 ## 14. Report of final plan
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the following questions (in the table below) in baseline and end line forms.
 
 **Title of Report in Metabase:** 
 
@@ -348,11 +375,11 @@ School: Name of school in the filter
 
 |Column|Description|
 |:--------|--|
-|Full Name||
-|Class Name||
-|School Name||
-|Gender||
-|Partner||
+|Full Name|First name and last name of student|
+|Class Name|Class or Std the student is studying currently|
+|School Name|Name of school the student belongs to|
+|Gender|Gender of student|
+|Partner|Name of Partner organisation|
 |Baseline: Have you worked on your Individual Development Plan||
 |Endline: Have you worked on your Individual Development Plan||
 |Baseline: Do you have your top 2 career options in mind?||
@@ -366,6 +393,8 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the questions for both the encounters baseline and end line. The questions are mentioned as the column names in the report.
+
 **Title of Report in Metabase:** 
 
 [Both baseline and endline done](https://reporting.avniproject.org/question/985)
@@ -374,14 +403,17 @@ School: Name of school in the filter
 
 **Criteria / Logic for data:**
 
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the questions only during baseline encounter and not in end line encounter. The questions are mentioned as the column names in the report.
+
 **Title of Report in Metabase:** 
 
 [Only Baseline done Endline not done](https://reporting.avniproject.org/question/986)
 
-
 ## 3. Only Endline done Baseline not done
 
 **Criteria / Logic for data:**
+
+In this report, we show the data of all the students from `Daftar Duniya` program and what they answered for the questions only during endline encounter and not in baseline encounter. The questions are mentioned as the column names in the report.
 
 **Title of Report in Metabase:** 
 

@@ -91,12 +91,12 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Like working with others||
-|Endline: Like working with others||
-|Baseline: Group Activity||
-|Endline: Group Activity||
-|Baseline: People like working with me||
-|Baseline: People like working with me||
+|Baseline: Like working with others|Answer given by the student for the given question during baseline encounter|
+|Endline: Like working with others|Answer given by the student for the given question during endline encounter|
+|Baseline: Group Activity|Answer given by the student for the given question during baseline encounter|
+|Endline: Group Activity|Answer given by the student for the given question during endline encounter|
+|Baseline: People like working with me|Answer given by the student for the given question during baseline encounter|
+|Endline: People like working with me|Answer given by the student for the given question during endline encounter|
 
 ## 3. Report on More Creative
 
@@ -117,12 +117,12 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: I like thinking differently from others||
+|Baseline: I like thinking differently from others|Answer given by the student for the given question during baseline encounter|
 |Endline: I like thinking differently from others||
-|Baseline: I like thinking of new ideas||
-|Endline: I like thinking of new ideas||
-|Baseline: I am a very curious person||
-|Endline: I am a very curious person||
+|Baseline: I like thinking of new ideas|Answer given by the student for the given question during baseline encounter|
+|Endline: I like thinking of new ideas|Answer given by the student for the given question during endline encounter|
+|Baseline: I am a very curious person|Answer given by the student for the given question during baseline encounter|
+|Endline: I am a very curious person|Answer given by the student for the given question during endline encounter|
 
 ## 4. Report of Better Communicators
 
@@ -143,8 +143,8 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: People think I am a good listener||
-|Endline: People think I am a good listener||
+|Baseline: People think I am a good listener|Answer given by the student for the given question during baseline encounter|
+|Endline: People think I am a good listener|Answer given by the student for the given question during endline encounter|
 
 ## 5. Report of Better Critical thinking skills
 
@@ -165,12 +165,12 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: I like to think logically and rationally||
-|Endline:I like to think logically and rationally||
-|Baseline: I like to debate and discuss using structured arguments and thought processes||
-|Endline: I like to debate and discuss using structured arguments and thought processes||
-|Baseline: I ask a lot of questions||
-|Endline: I ask a lot of questions||
+|Baseline: I like to think logically and rationally|Answer given by the student for the given question during baseline encounter|
+|Endline:I like to think logically and rationally|Answer given by the student for the given question during endline encounter|
+|Baseline: I like to debate and discuss using structured arguments and thought processes|Answer given by the student for the given question during baseline encounter|
+|Endline: I like to debate and discuss using structured arguments and thought processes|Answer given by the student for the given question during endline encounter|
+|Baseline: I ask a lot of questions|Answer given by the student for the given question during baseline encounter|
+|Endline: I ask a lot of questions|Answer given by the student for the given question during endline encounter|
 
 ## 6. Report of Increase in self rating of skills
 
@@ -191,14 +191,14 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: On a scale of 1-5, rate yourself on your Communication Skills||
-|Endline: On a scale of 1-5, rate yourself on your Communication Skills||
-|Baseline: On a scale of 1-5, rate yourself on collaboration||
-|Endline: On a scale of 1-5, rate yourself on collaboration||
-|Baseline: On a scale of 1-5, rate yourself on creativity||
-|Endline: On a scale of 1-5, rate yourself on creativity||
-|Baseline: On a scale of 1-5, rate yourself on critical thinking||
-|Endline: On a scale of 1-5, rate yourself on critical thinking||
+|Baseline: On a scale of 1-5, rate yourself on your Communication Skills|Answer given by the student for the given question during baseline encounter|
+|Endline: On a scale of 1-5, rate yourself on your Communication Skills|Answer given by the student for the given question during endline encounter|
+|Baseline: On a scale of 1-5, rate yourself on collaboration|Answer given by the student for the given question during baseline encounter|
+|Endline: On a scale of 1-5, rate yourself on collaboration|Answer given by the student for the given question during endline encounter|
+|Baseline: On a scale of 1-5, rate yourself on creativity|Answer given by the student for the given question during baseline encounter|
+|Endline: On a scale of 1-5, rate yourself on creativity|Answer given by the student for the given question during endline encounter|
+|Baseline: On a scale of 1-5, rate yourself on critical thinking|Answer given by the student for the given question during baseline encounter|
+|Endline: On a scale of 1-5, rate yourself on critical thinking|Answer given by the student for the given question during endline encounter|
 
 ## 7. Report of Increase in awareness of their skills
 
@@ -219,10 +219,10 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
-|Endline: Can you think of 3 hard skills you have gained in school that will help you in your future career||
-|Baseline: How many soft skills do you think you have?||
-|Endline: How many soft skills do you think you have?||
+|Baseline: Can you think of 3 hard skills you have gained in school that will help you in your future career|Answer given by the student for the given question during baseline encounter|
+|Endline: Can you think of 3 hard skills you have gained in school that will help you in your future career|Answer given by the student for the given question during endline encounter|
+|Baseline: How many soft skills do you think you have?|Answer given by the student for the given question during baseline encounter|
+|Endline: How many soft skills do you think you have?|Answer given by the student for the given question during endline encounter|
 
 ## 8. Report of Increase in Understanding the importance of these skills
 
@@ -242,8 +242,8 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Do you think these skills will help you in your work place?||
-|Endline: Do you think these skills will help you in your work place?||
+|Baseline: Do you think these skills will help you in your work place?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you think these skills will help you in your work place?|Answer given by the student for the given question during endline encounter|
 
 ## 9. Report of understanding of planning and its importance
 
@@ -264,10 +264,10 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Do you understand what planning is?||
-|Endline: Do you understand what planning is?||
-|Baseline: On a scale of 1- 3, how important do you think planning is?||
-|Endline: On a scale of 1- 3, how important do you think planning is?||
+|Baseline: Do you understand what planning is?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you understand what planning is?|Answer given by the student for the given question during endline encounter|
+|Baseline: On a scale of 1- 3, how important do you think planning is?|Answer given by the student for the given question during baseline encounter|
+|Endline: On a scale of 1- 3, how important do you think planning is?|Answer given by the student for the given question during endline encounter|
 
 ## 10. Report of Increase in Planning as a habit
 
@@ -288,10 +288,10 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: You have an event in 3 months. What do you do?||
-|Endline: You have an event in 3 months. What do you do?||
-|Baseline: How much have you thought about planning your career?||
-|Endline: How much have you thought about planning your career?||
+|Baseline: You have an event in 3 months. What do you do?|Answer given by the student for the given question during baseline encounter|
+|Endline: You have an event in 3 months. What do you do?|Answer given by the student for the given question during endline encounter|
+|Baseline: How much have you thought about planning your career?|Answer given by the student for the given question during baseline encounter|
+|Endline: How much have you thought about planning your career?|Answer given by the student for the given question during endline encounter|
 
 ## 11. Report of Increase in number of kids who have plan for the future
 
@@ -312,10 +312,10 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: What do you plan to do after high school?||
-|Endline: What do you plan to do after high school?||
-|Baseline: Do you know what you want to study after you finish school?||
-|Endline: Do you know what you want to study after you finish school?||
+|Baseline: What do you plan to do after high school?|Answer given by the student for the given question during baseline encounter|
+|Endline: What do you plan to do after high school?|Answer given by the student for the given question during endline encounter|
+|Baseline: Do you know what you want to study after you finish school?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you know what you want to study after you finish school?|Answer given by the student for the given question during endline encounter|
 
 ## 12. Report of Decrease in number of kids who are stuck
 
@@ -336,8 +336,8 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Are you stuck anywhere in the process? If yes, where?||
-|Endline: Are you stuck anywhere in the process? If yes, where?||
+|Baseline: Are you stuck anywhere in the process? If yes, where?|Answer given by the student for the given question during baseline encounter|
+|Endline: Are you stuck anywhere in the process? If yes, where?|Answer given by the student for the given question during endline encounter|
 
 ## 13. Report of Understanding of challenges one will face
 
@@ -358,8 +358,8 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Do you think you will face challenges in reaching your dream career?||
-|Endline: Do you think you will face challenges in reaching your dream career?||
+|Baseline: Do you think you will face challenges in reaching your dream career?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you think you will face challenges in reaching your dream career?|Answer given by the student for the given question during endline encounter|
 
 ## 14. Report of final plan
 
@@ -380,12 +380,12 @@ In this report, we show the data of all the students from `Daftar Duniya` progra
 |School Name|Name of school the student belongs to|
 |Gender|Gender of student|
 |Partner|Name of Partner organisation|
-|Baseline: Have you worked on your Individual Development Plan||
-|Endline: Have you worked on your Individual Development Plan||
-|Baseline: Do you have your top 2 career options in mind?||
-|Endline: Do you have your top 2 career options in mind?||
-|Baseline: Do you have a plan for the next 2 years?||
-|Endline: Do you have a plan for the next 2 years?||
+|Baseline: Have you worked on your Individual Development Plan|Answer given by the student for the given question during baseline encounter|
+|Endline: Have you worked on your Individual Development Plan|Answer given by the student for the given question during endline encounter|
+|Baseline: Do you have your top 2 career options in mind?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you have your top 2 career options in mind?|Answer given by the student for the given question during endline encounter|
+|Baseline: Do you have a plan for the next 2 years?|Answer given by the student for the given question during baseline encounter|
+|Endline: Do you have a plan for the next 2 years?|Answer given by the student for the given question during endline encounter|
 
 ## SOME EXTRA REPORTS
 
